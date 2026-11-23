@@ -73,6 +73,8 @@ data.gov.ru, openbudget.mfnso.ru, Яндекс.Расписания, 2GIS, ГИ�
   — оповещение о гололёде по одной температуре горело всегда и не прошло проверку на ДТП (2026-11-17).
 - Урок: [open-meteo-archive-default-is-forecast-not-reanalysis](../../../knowledge/lessons/open-meteo-archive-default-is-forecast-not-reanalysis.md)
   — «факт» из архива Open-Meteo по умолчанию оказался тем же прогнозом IFS; ретропроверка снега (2026-11-18).
+- Урок: [expert-summary-first-person-prose-not-bullets](../../../knowledge/lessons/expert-summary-first-person-prose-not-bullets.md)
+  — конспект НИР для экспертов: прозой от первого лица автора, а не пунктами (2026-11-18).
 - Концепт: [iq-roadmap](../../../concepts/iq-roadmap.md)
 - Плейбук: [09-charter-reports-growth](../../../docs/playbooks/09-charter-reports-growth.md) §C
 - Использован как референс в: [ragraf](../ragraf/) (Studio editor)

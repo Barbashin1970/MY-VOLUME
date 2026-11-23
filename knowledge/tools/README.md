@@ -52,6 +52,7 @@ docker, vercel, postgres CLI, IDE-настройки, и т.д.
 - `railway-fastapi-deploy.md` — как поднимаешь backend (LEYKA, RAGRAF).
 - `git-commit-conventions.md` — твой стиль коммитов.
 - `pip-audit-npm-audit.md` — что прогоняешь перед стартом проекта.
+- `pytest-param-ids-non-ascii-escaping.md` — pytest печатает кириллицу в ids параметров как `\uXXXX`; сопоставитель «своей красной проверки» должен это раскрывать (RAGRAF, 2026-11-18).
 
 ## Шаблон
 

@@ -1,6 +1,6 @@
 ---
 title: АРХИ (Платформа АРХИ, компактная редакция)
-description: Надстройка над чужой системой управления проектами: читает ход строительных работ из Plan-R, применяет формально записанные регламенты и доводит вердикт до ответственного с предписанным действием и сроком.
+description: "Надстройка над чужой системой управления проектами: читает ход строительных работ из Plan-R, применяет формально записанные регламенты и доводит вердикт до ответственного с предписанным действием и сроком."
 tags: [project, stack/fastapi-vanilla, domain/construction, status/active, category/A, gost-19, niokr]
 status: active
 category: A
@@ -16,6 +16,7 @@ related:
   - knowledge/lessons/shell-bracket-class-matches-cyrillic.md
   - knowledge/lessons/mutation-without-invalidation-leaves-stale-screen.md
   - knowledge/lessons/own-instance-metric-reads-as-accusation.md
+  - knowledge/lessons/doc-numbers-measured-on-red-run-understate-passed.md
 ---
 
 # АРХИ — платформа контроля регламентов на стройке
@@ -150,5 +151,7 @@ related:
   и выросший здесь `otbor-proverok`.
 - Уроки: четыре записаны 2026-09-19 (см. `related` в шапке) плюс
   [mutation-without-invalidation-leaves-stale-screen](../../../knowledge/lessons/mutation-without-invalidation-leaves-stale-screen.md)
-  и [own-instance-metric-reads-as-accusation](../../../knowledge/lessons/own-instance-metric-reads-as-accusation.md).
+  и [own-instance-metric-reads-as-accusation](../../../knowledge/lessons/own-instance-metric-reads-as-accusation.md);
+  2026-11-20 — [doc-numbers-measured-on-red-run-understate-passed](../../../knowledge/lessons/doc-numbers-measured-on-red-run-understate-passed.md):
+  замер чисел на красном наборе, второй замер в ритуале.
 - Донор кода и набора проверок: [nsk-opendata-bot](../nsk-opendata-bot/README.md).
